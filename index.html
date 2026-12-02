@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111126">
+<title>GM MASTER | Customer Portal</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;color:#fff;
+ font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#101020,#21183d,#111126);
+ background-size:300% 300%;
+ animation:bg 12s ease infinite;
+ display:flex;align-items:center;justify-content:center;
+ padding:20px
+}
+@keyframes bg{
+ 0%,100%{background-position:0% 50%}
+ 50%{background-position:100% 50%}
+}
+.card{
+ width:100%;max-width:420px;padding:32px 24px;
+ border:1px solid #ffffff25;border-radius:25px;
+ background:#ffffff10;backdrop-filter:blur(18px);
+ box-shadow:0 20px 60px #0005;text-align:center
+}
+.logo{
+ width:70px;height:70px;margin:auto;
+ border-radius:22px;background:linear-gradient(135deg,#e6c98c,#9e783d);
+ color:#171329;display:grid;place-items:center;
+ font-size:27px;font-weight:900
+}
+h1{font-size:28px;letter-spacing:3px;margin:18px 0 5px}
+.gold{color:#e6c98c}
+p{color:#c5c2d2;line-height:1.6;font-size:14px}
+.line{height:1px;background:#ffffff20;margin:25px 0}
+.btn{
+ display:block;width:100%;padding:15px;margin-top:14px;
+ border:0;border-radius:12px;font-size:15px;
+ font-weight:bold;text-decoration:none;cursor:pointer
+}
+.facebook{background:#1877f2;color:white}
+.secondary{background:#ffffff12;color:white;border:1px solid #ffffff25}
+.small{font-size:11px;color:#aaa7b8;margin-top:22px}
+</style>
+</head>
+<body>
+<main class="card">
+ <div class="logo">GM</div>
+ <h1>GM <span class="gold">MASTER</span></h1>
+ <p>Premium Business Customer Support</p>
+ <div class="line"></div>
+ <h2>Welcome</h2>
+ <p>Sign in to access your customer support portal.</p>
+ <button class="btn facebook" onclick="alert('Official Facebook Login will be connected in the next setup step.')">
+  Continue with Facebook
+ </button>
+ <button class="btn secondary" onclick="alert('Customer support portal is being set up.')">
+  Customer Support
+ </button>
+ <div class="small">
+  Secure customer access · GM MASTER<br>
+  © 2026 GM MASTER
+ </div>
+</main>
+</body>
+</html>
